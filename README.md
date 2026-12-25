@@ -1,4 +1,4 @@
-# llm infra stack
+# LLM Infrastructure Stack
 
 **Seven production-grade, zero-runtime-dependency TypeScript libraries covering the full lifecycle of building reliable LLM applications — from streaming raw tokens to governing tool calls.**
 
@@ -22,7 +22,7 @@ Every repository in this collection is built to the same engineering standard:
 | [llm-resilience](https://github.com/dev-javadmaleki-code/llm-resilience) | Keeps LLM calls alive under real-world failure | Weighted multi-provider routing, retry with jittered backoff, circuit breakers, concurrency limits and budgets, timeout enforcement, automatic failover, OpenAI / Anthropic / Gemini adapters and the createReliableClient orchestrator. 254 tests. |
 | [genai-otel-kit](https://github.com/dev-javadmaleki-code/genai-otel-kit) | Observability for GenAI workloads | OpenTelemetry-compatible spans with GenAI semantic attributes, TTFT and streaming metrics, token-cost tracking, privacy-aware redaction before telemetry leaves the process. 160 tests. |
 | [toolgate](https://github.com/dev-javadmaleki-code/toolgate) | Security runtime for AI agent tool calls | Policy engine, taint tracking across arguments, human approval gates, egress control and an append-only audit journal. 168 tests. |
-| [ai-engineering-portfolio](https://github.com/dev-javadmaleki-code/ai-engineering-portfolio) | This index | Cross-links, conventions and the architecture story that ties the six libraries together. |
+| [llm-infra-stack](https://github.com/dev-javadmaleki-code/llm-infra-stack) | This index | Cross-links, conventions and the architecture story that ties the six libraries together. |
 
 ## How the pieces fit together
 
