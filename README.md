@@ -1,4 +1,4 @@
-# AI Engineering Portfolio
+# llm infra stack
 
 **Seven production-grade, zero-runtime-dependency TypeScript libraries covering the full lifecycle of building reliable LLM applications — from streaming raw tokens to governing tool calls.**
 
