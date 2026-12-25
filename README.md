@@ -1,6 +1,6 @@
 # LLM Infrastructure Stack
 
-**Seven production-grade, zero-runtime-dependency TypeScript libraries covering the full lifecycle of building reliable LLM applications — from streaming raw tokens to governing tool calls.**
+**six production-grade, zero-runtime-dependency TypeScript libraries covering the full lifecycle of building reliable LLM applications — from streaming raw tokens to governing tool calls.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
